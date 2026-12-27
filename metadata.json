@@ -1,0 +1,6 @@
+{
+  "name": "100-in-1 Retro Arcade",
+  "description": "A high-fidelity retro games arcade featuring 100-in-1 cartridge style games (Snake, Brick Breaker, Pong, Match Cards, Whack-a-Mole, Simon, Wordle, Clicker Adventure) and an AI Dynamic Game Generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
